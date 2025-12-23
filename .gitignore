@@ -1,0 +1,19 @@
+# Python/Django
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+venv/
+env/
+.venv/
+migrations/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+backup-*.tar.gz
